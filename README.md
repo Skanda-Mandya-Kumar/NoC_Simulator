@@ -2,6 +2,18 @@
 
 Independent educational implementations in Python and C++17.
 
+## Motivation
+
+As I explored multicore architecture, I wanted to understand how cores communicate once they are spread across a chip.
+
+## Problem Statement
+
+Topology and routing determine communication distance and potential contention.
+
+## Project Objectives
+
+Explore XY routing and hop counts before modeling router timing.
+
 ## Architecture
 
 ```text
